@@ -24,7 +24,7 @@ Live site: https://cart-sand.vercel.app/
 No install or build is needed. Serve the folder with any static server, for example:
 
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
 Then open http://localhost:8080/. An internet connection is needed to load Vue from unpkg.
