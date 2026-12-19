@@ -54,7 +54,6 @@ props: {
             description: "FBI and NY Islanders baseball-type hats in different sizes and colors",
             url: "https://www.armysurplusworld.com/fbi-hat",
             inventory: 11,
-            onSale: true,
             reviews: [],
             details: ['50% cotton', '30% wool', '20% polyester'],
             variants: [
@@ -114,9 +113,7 @@ props: {
             }
         },
         sale() {
-            if (this.onSale == true) {
-                return this.brand + ' ' + this.product + ' are on sale!'
-            }
+            return this.brand + ' ' + this.product + ' are on sale!'
         },
           shipping() {
                 if (this.premium) {
