@@ -1,9 +1,5 @@
 app.component('product-display', {
 props: {
-    premium: {
-      type: Boolean,
-      required: true
-    },
     cartl : {
         type: Number,
         required: false
@@ -25,7 +21,7 @@ props: {
             <p v-if="inStock">In Stock</p>
             <p v-else>Out of Stock</p>
             
-            <p>Shipping: {{ shipping }}</p>
+            <p>Shipping: Free</p>
             <!-- 
             <ul>
               <li v-for="each_size in sizes" :key="each_size.id">{{ each_size.size }}</li>
@@ -118,12 +114,6 @@ props: {
                 return this.brand + ' ' + this.product + ' are on sale!'
             }
         },
-          shipping() {
-                if (this.premium) {
-                return 'Free'
-                }
-                return 17.99
-                }
         },
         removeBtn() {
             if (this.cartl == 0) {

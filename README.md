@@ -9,7 +9,7 @@ Live site: https://cart-sand.vercel.app/
 - Product display with two variants (FBI and NY Islanders hats); hovering a color circle switches the image and stock status
 - In-stock / out-of-stock state that disables the cart buttons
 - Add to Cart / Remove Item with a running cart count in the header
-- Sale banner and shipping price (free for premium users, otherwise 17.99)
+- Sale banner and free shipping
 - Review form (name, review, 1-5 rating, "would you recommend?") with validation, plus a list of submitted reviews
 - Animated background gradient and title color cycling in CSS
 
